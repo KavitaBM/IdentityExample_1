@@ -1,0 +1,10 @@
+﻿<h2>User Login</h2>
+<form method="post">
+    <input type="email" name="email" placeholder="Enter email" required/>
+    <br/><br/>
+    <input type="password" name="password" placeholder="Enter password" required />
+    <br /><br />
+    <button type="submit">Login</button>
+    <a asp-action="Register">Register</a>
+    <div asp-validation-summary="All"></div>
+</form>
